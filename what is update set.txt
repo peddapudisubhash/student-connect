@@ -1,0 +1,34 @@
+what is update set
+
+an update set is a group of configuration changes or customizations that can be used to track all individual developer changes and moving changes from one instance to another . this feature will allow the administrations to group series of changes into a particular set and the move them as a other system for testing or deployment purpose.
+
+update sets will track all our developer changes to applications and system platform features. this allows developers to create new functionally on a non production instance and moving the changes to another changes.
+
+all
+system update sets
+create one local update set 
+click on new 
+give the name of update set and give the date and description
+submit 
+now all search for change 
+change new 
+all 
+normal
+go to form design
+requested by - mandatory
+number - read only 
+short description - mandatory
+drag feilds to down 
+requested by date - mandatory
+change plan - mandatory
+create the ui policies 
+configure - form builder
+right up side 
+click policies and rules
+add ui policy 
+save
+again configure
+
+
+
+
